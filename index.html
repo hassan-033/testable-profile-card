@@ -3,113 +3,135 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Profile Card - Frontend Wizards Stage 0</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Hassan Olaitan - Profile</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <article
-      data-testid="test-profile-card"
-      role="article"
-      aria-label="User profile card"
-    >
-      <div class="card-content">
-        <header>
-          <figure>
-            <img
-              data-testid="test-user-avatar"
-              src="Images/IMG-20240119-WA0041~2.jpg"
-              alt="Profile picture of Sarah Johnson"
-            />
-          </figure>
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">HO</a>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html" class="active" aria-current="page">Home</a>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
 
-          <h2 data-testid="test-user-name">Hassan Adetola Olaitan</h2>
+    <main>
+      <article
+        data-testid="test-profile-card"
+        role="article"
+        aria-label="User profile card"
+      >
+        <div class="card-content">
+          <header>
+            <figure>
+              <img
+                data-testid="test-user-avatar"
+                src="Images/IMG-20240119-WA0041~2.jpg"
+                alt="Profile picture of Hassan Adetola Olaitan"
+              />
+            </figure>
 
-          <div class="time-badge" aria-live="polite" aria-atomic="true">
-            <span class="visually-hidden">Current timestamp: </span>
-            <span data-testid="test-user-time" id="timestamp"></span>
-          </div>
-        </header>
+            <h1 data-testid="test-user-name">Hassan Adetola Olaitan</h1>
 
-        <div>
-          <p data-testid="test-user-bio">
-            Front-end developer and UI/UX enthusiast focused on building sleek,
-            accessible web experiences. Currently shaping the future of smart
-            technology through design and innovation.
-          </p>
+            <div class="time-badge" aria-live="polite" aria-atomic="true">
+              <span class="visually-hidden">Current timestamp: </span>
+              <span data-testid="test-user-time" id="timestamp"></span>
+            </div>
+          </header>
 
-          <nav
-            data-testid="test-user-social-links"
-            aria-label="Social media links"
-          >
-            <ul>
-              <li>
-                <a
-                  href="https://github.com/hassan-033/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-testid="test-user-social-github"
-                  aria-label="Visit Sarah's GitHub profile"
-                >
-                  🐙 GitHub
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://x.com/hassano20097441"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-testid="test-user-social-twitter"
-                  aria-label="Visit Sarah's Twitter profile"
-                >
-                  🐦 Twitter
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.linkedin.com/in/hassan-olaitan"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-testid="test-user-social-linkedin"
-                  aria-label="Visit Sarah's LinkedIn profile"
-                >
-                  💼 LinkedIn
-                </a>
-              </li>
-            </ul>
-          </nav>
+          <div>
+            <p data-testid="test-user-bio">
+              Front-end developer and UI/UX enthusiast focused on building
+              sleek, accessible web experiences. Currently shaping the future of
+              smart technology through design and innovation.
+            </p>
 
-          <div class="details-grid">
-            <section
-              data-testid="test-user-hobbies"
-              aria-labelledby="hobbies-heading"
+            <nav
+              data-testid="test-user-social-links"
+              aria-label="Social media links"
             >
-              <h3 id="hobbies-heading">🎨 Hobbies</h3>
               <ul>
-                <li>Building and tinkering with tech projects</li>
-                <li>Learning complex systems deeply</li>
-                <li>Designing smooth, clean user experiences</li>
-                <li>Strategic thinking and self-evolution</li>
-                <li>Challenging my limits</li>
+                <li>
+                  <a
+                    href="https://github.com/hassan-033/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="test-user-social-github"
+                    aria-label="Visit Hassan's GitHub profile"
+                  >
+                    🐙 GitHub
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://x.com/hassano20097441"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="test-user-social-twitter"
+                    aria-label="Visit Hassan's Twitter profile"
+                  >
+                    🐦 Twitter
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/in/hassan-olaitan"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="test-user-social-linkedin"
+                    aria-label="Visit Hassan's LinkedIn profile"
+                  >
+                    💼 LinkedIn
+                  </a>
+                </li>
               </ul>
-            </section>
+            </nav>
 
-            <section
-              data-testid="test-user-dislikes"
-              aria-labelledby="dislikes-heading"
-            >
-              <h3 id="dislikes-heading">😤 Dislikes</h3>
-              <ul>
-                <li>Mediocrity or lack of ambition</li>
-                <li>Messy or inefficient code/design</li>
-                <li>People who talk big but deliver small</li>
-                <li>Being boxed in or micromanaged</li>
-                <li>Stagnation (mental or technical)</li>
-              </ul>
-            </section>
+            <div class="details-grid">
+              <section
+                data-testid="test-user-hobbies"
+                aria-labelledby="hobbies-heading"
+              >
+                <h2 id="hobbies-heading">🎨 Hobbies</h2>
+                <ul>
+                  <li>Building and tinkering with tech projects</li>
+                  <li>Learning complex systems deeply</li>
+                  <li>Designing smooth, clean user experiences</li>
+                  <li>Strategic thinking and self-evolution</li>
+                  <li>Challenging my limits</li>
+                </ul>
+              </section>
+
+              <section
+                data-testid="test-user-dislikes"
+                aria-labelledby="dislikes-heading"
+              >
+                <h2 id="dislikes-heading">😤 Dislikes</h2>
+                <ul>
+                  <li>Mediocrity or lack of ambition</li>
+                  <li>Messy or inefficient code/design</li>
+                  <li>People who talk big but deliver small</li>
+                  <li>Being boxed in or micromanaged</li>
+                  <li>Stagnation (mental or technical)</li>
+                </ul>
+              </section>
+            </div>
           </div>
         </div>
-      </div>
-    </article>
+      </article>
+    </main>
+
+    <footer class="main-footer">
+      <p>
+        &copy; 2025 Hassan Adetola Olaitan. Built with semantic HTML &
+        accessibility in mind.
+      </p>
+    </footer>
 
     <script src="script.js"></script>
   </body>

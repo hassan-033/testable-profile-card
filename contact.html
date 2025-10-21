@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Hassan Olaitan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">HO</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li>
+            <a href="contact.html" class="active" aria-current="page"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="contact-page">
+      <div class="page-header">
+        <h1>Get In Touch</h1>
+        <p>
+          Have a question or want to collaborate? I'd love to hear from you!
+        </p>
+      </div>
+
+      <div class="contact-container">
+        <form
+          id="contactForm"
+          class="contact-form"
+          novalidate
+          aria-label="Contact form"
+        >
+          <div class="form-group">
+            <label for="name">
+              Full Name <span class="required" aria-label="required">*</span>
+            </label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              data-testid="test-contact-name"
+              aria-required="true"
+              aria-describedby="name-error"
+              autocomplete="name"
+            />
+            <span
+              id="name-error"
+              class="error-message"
+              data-testid="test-contact-error-name"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">
+              Email Address
+              <span class="required" aria-label="required">*</span>
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              data-testid="test-contact-email"
+              aria-required="true"
+              aria-describedby="email-error"
+              autocomplete="email"
+            />
+            <span
+              id="email-error"
+              class="error-message"
+              data-testid="test-contact-error-email"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">
+              Subject <span class="required" aria-label="required">*</span>
+            </label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              data-testid="test-contact-subject"
+              aria-required="true"
+              aria-describedby="subject-error"
+            />
+            <span
+              id="subject-error"
+              class="error-message"
+              data-testid="test-contact-error-subject"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">
+              Message <span class="required" aria-label="required">*</span>
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              data-testid="test-contact-message"
+              aria-required="true"
+              aria-describedby="message-error message-hint"
+            ></textarea>
+            <span id="message-hint" class="hint-text"
+              >Minimum 10 characters</span
+            >
+            <span
+              id="message-error"
+              class="error-message"
+              data-testid="test-contact-error-message"
+              role="alert"
+              aria-live="polite"
+            ></span>
+          </div>
+
+          <button
+            type="submit"
+            class="submit-btn"
+            data-testid="test-contact-submit"
+          >
+            Send Message
+          </button>
+
+          <div
+            id="successMessage"
+            class="success-message hidden"
+            data-testid="test-contact-success"
+            role="alert"
+            aria-live="polite"
+          >
+            ✓ Thank you! Your message has been sent successfully. I'll get back
+            to you soon.
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <h2>Other Ways to Connect</h2>
+          <div class="info-item">
+            <span class="icon">📧</span>
+            <div>
+              <h3>Email</h3>
+              <p>hassanolaitan033@gmail.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon">📱</span>
+            <div>
+              <h3>Phone</h3>
+              <p>+234 (0) 905-8101-564</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="icon">📍</span>
+            <div>
+              <h3>Location</h3>
+              <p>Lagos, Nigeria</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="main-footer">
+      <p>
+        &copy; 2025 Hassan Adetola Olaitan. Built with semantic HTML &
+        accessibility in mind.
+      </p>
+    </footer>
+
+    <script src="contact.js"></script>
+  </body>
+</html>
